@@ -3,6 +3,7 @@ import type { Locale } from '@/lib/i18n/config';
 import TextAnalyzer from '@/components/features/TextAnalyzer';
 import LanguageSwitcher from '@/components/ui/LanguageSwitcher';
 import ThemeToggle from '@/components/ui/ThemeToggle';
+import CookieSettingsLink from '@/components/ui/CookieSettingsLink';
 
 interface HomeProps {
   params: Promise<{ locale: string }>;
@@ -47,6 +48,7 @@ export default async function Home({ params }: HomeProps) {
           <div className="flex items-center gap-4">
             <a href="https://peter-stuhlmann-webentwicklung.de/impressum" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-colors duration-200">{dict.footer.legal}</a>
             <a href="https://peter-stuhlmann-webentwicklung.de/datenschutzerklaerung" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-colors duration-200">{dict.footer.privacy}</a>
+            <CookieSettingsLink label={dict.consent.revoke} />
           </div>
         </div>
       </footer>

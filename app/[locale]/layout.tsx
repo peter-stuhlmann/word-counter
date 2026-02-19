@@ -6,6 +6,8 @@ import { locales, isRtl } from '@/lib/i18n/config';
 import { getDictionary } from '@/lib/i18n/dictionaries';
 import type { Locale } from '@/lib/i18n/config';
 import type { Metadata } from 'next';
+import CookieConsent from '@/components/ui/CookieConsent';
+import GoogleAnalytics from '@/components/ui/GoogleAnalytics';
 import '@/app/globals.css';
 
 const geistSans = Geist({ variable: '--font-geist-sans', subsets: ['latin'] });
@@ -60,6 +62,7 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
 
   const typedLocale = locale as Locale;
   const dir = isRtl(typedLocale) ? 'rtl' : 'ltr';
+  const dict = await getDictionary(typedLocale);
 
   const cookieStore = await cookies();
   const themeCookie = cookieStore.get('theme')?.value;
@@ -77,6 +80,8 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
       </head>
       <body className={getFontClasses(typedLocale)}>
         {children}
+        <CookieConsent dict={dict} />
+        <GoogleAnalytics />
       </body>
     </html>
   );

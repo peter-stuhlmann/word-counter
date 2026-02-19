@@ -31,6 +31,13 @@
     "privacy": "Privacy Policy",
     "allRightsReserved": "All rights reserved"
   },
+  "consent": {
+    "title": "Cookie Settings",
+    "description": "We use cookies to analyze website usage. Your data is processed anonymously. You can withdraw your consent at any time.",
+    "accept": "Accept",
+    "decline": "Decline",
+    "revoke": "Cookie Settings"
+  },
   "notFound": {
     "title": "Page not found",
     "description": "The requested page does not exist.",

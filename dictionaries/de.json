@@ -31,6 +31,13 @@
     "privacy": "Datenschutzerklärung",
     "allRightsReserved": "Alle Rechte vorbehalten"
   },
+  "consent": {
+    "title": "Cookie-Einstellungen",
+    "description": "Wir verwenden Cookies zur Analyse der Websitenutzung. Deine Daten werden anonymisiert verarbeitet. Du kannst deine Einwilligung jederzeit widerrufen.",
+    "accept": "Akzeptieren",
+    "decline": "Ablehnen",
+    "revoke": "Cookie-Einstellungen"
+  },
   "notFound": {
     "title": "Seite nicht gefunden",
     "description": "Die angeforderte Seite existiert nicht.",

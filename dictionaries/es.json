@@ -31,6 +31,13 @@
     "privacy": "Política de privacidad",
     "allRightsReserved": "Todos los derechos reservados"
   },
+  "consent": {
+    "title": "Configuración de cookies",
+    "description": "Utilizamos cookies para analizar el uso del sitio web. Tus datos se procesan de forma anónima. Puedes retirar tu consentimiento en cualquier momento.",
+    "accept": "Aceptar",
+    "decline": "Rechazar",
+    "revoke": "Configuración de cookies"
+  },
   "notFound": {
     "title": "Página no encontrada",
     "description": "La página solicitada no existe.",
