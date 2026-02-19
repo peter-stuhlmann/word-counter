@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "Contatore di parole e caratteri",
+    "description": "Strumento gratuito online per contare parole, caratteri e analizzare testi."
+  },
+  "common": {
+    "appName": "WordCountr",
+    "language": "Lingua",
+    "toggleTheme": "Cambia tema",
+    "backToHome": "Torna alla home"
+  },
+  "counter": {
+    "placeholder": "Inizia a digitare o incolla il tuo testo qui...",
+    "words": "Parole",
+    "characters": "Caratteri",
+    "charactersNoSpaces": "Caratteri (senza spazi)",
+    "sentences": "Frasi",
+    "paragraphs": "Paragrafi",
+    "readingTime": "Tempo di lettura"
+  },
+  "nav": {
+    "home": "Home",
+    "legal": "Note legali",
+    "privacy": "Privacy"
+  },
+  "footer": {
+    "legal": "Note legali",
+    "privacy": "Informativa sulla privacy",
+    "allRightsReserved": "Tutti i diritti riservati"
+  },
+  "notFound": {
+    "title": "Pagina non trovata",
+    "description": "La pagina richiesta non esiste.",
+    "backHome": "Torna alla home"
+  }
+}

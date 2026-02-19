@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "عداد الكلمات والأحرف",
+    "description": "أداة مجانية عبر الإنترنت لعد الكلمات والأحرف وتحليل النصوص."
+  },
+  "common": {
+    "appName": "WordCountr",
+    "language": "اللغة",
+    "toggleTheme": "تبديل المظهر",
+    "backToHome": "العودة إلى الرئيسية"
+  },
+  "counter": {
+    "placeholder": "ابدأ بالكتابة أو الصق النص هنا...",
+    "words": "الكلمات",
+    "characters": "الأحرف",
+    "charactersNoSpaces": "الأحرف (بدون مسافات)",
+    "sentences": "الجمل",
+    "paragraphs": "الفقرات",
+    "readingTime": "وقت القراءة"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "legal": "إشعار قانوني",
+    "privacy": "الخصوصية"
+  },
+  "footer": {
+    "legal": "إشعار قانوني",
+    "privacy": "سياسة الخصوصية",
+    "allRightsReserved": "جميع الحقوق محفوظة"
+  },
+  "notFound": {
+    "title": "الصفحة غير موجودة",
+    "description": "الصفحة المطلوبة غير موجودة.",
+    "backHome": "العودة إلى الرئيسية"
+  }
+}

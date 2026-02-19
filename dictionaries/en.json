@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "Word & Character Counter",
+    "description": "Free online tool for counting words, characters, and text analysis."
+  },
+  "common": {
+    "appName": "WordCountr",
+    "language": "Language",
+    "toggleTheme": "Toggle theme",
+    "backToHome": "Back to home"
+  },
+  "counter": {
+    "placeholder": "Start typing or paste your text here...",
+    "words": "Words",
+    "characters": "Characters",
+    "charactersNoSpaces": "Characters (no spaces)",
+    "sentences": "Sentences",
+    "paragraphs": "Paragraphs",
+    "readingTime": "Reading time"
+  },
+  "nav": {
+    "home": "Home",
+    "legal": "Legal Notice",
+    "privacy": "Privacy"
+  },
+  "footer": {
+    "legal": "Legal Notice",
+    "privacy": "Privacy Policy",
+    "allRightsReserved": "All rights reserved"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The requested page does not exist.",
+    "backHome": "Back to home"
+  }
+}

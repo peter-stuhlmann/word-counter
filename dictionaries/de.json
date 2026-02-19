@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "Wort- & Zeichenzähler",
+    "description": "Kostenloses Online-Tool zum Zählen von Wörtern, Zeichen und zur Textanalyse."
+  },
+  "common": {
+    "appName": "WordCountr",
+    "language": "Sprache",
+    "toggleTheme": "Design umschalten",
+    "backToHome": "Zurück zur Startseite"
+  },
+  "counter": {
+    "placeholder": "Beginne hier zu tippen oder füge deinen Text ein...",
+    "words": "Wörter",
+    "characters": "Zeichen",
+    "charactersNoSpaces": "Zeichen (ohne Leerzeichen)",
+    "sentences": "Sätze",
+    "paragraphs": "Absätze",
+    "readingTime": "Lesezeit"
+  },
+  "nav": {
+    "home": "Startseite",
+    "legal": "Impressum",
+    "privacy": "Datenschutz"
+  },
+  "footer": {
+    "legal": "Impressum",
+    "privacy": "Datenschutzerklärung",
+    "allRightsReserved": "Alle Rechte vorbehalten"
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "description": "Die angeforderte Seite existiert nicht.",
+    "backHome": "Zur Startseite"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "מונה מילים ותווים",
+    "description": "כלי מקוון חינמי לספירת מילים, תווים וניתוח טקסטים."
+  },
+  "common": {
+    "appName": "WordCountr",
+    "language": "שפה",
+    "toggleTheme": "החלף ערכת נושא",
+    "backToHome": "חזרה לדף הבית"
+  },
+  "counter": {
+    "placeholder": "התחל להקליד או הדבק את הטקסט כאן...",
+    "words": "מילים",
+    "characters": "תווים",
+    "charactersNoSpaces": "תווים (ללא רווחים)",
+    "sentences": "משפטים",
+    "paragraphs": "פסקאות",
+    "readingTime": "זמן קריאה"
+  },
+  "nav": {
+    "home": "דף הבית",
+    "legal": "הודעה משפטית",
+    "privacy": "פרטיות"
+  },
+  "footer": {
+    "legal": "הודעה משפטית",
+    "privacy": "מדיניות פרטיות",
+    "allRightsReserved": "כל הזכויות שמורות"
+  },
+  "notFound": {
+    "title": "הדף לא נמצא",
+    "description": "הדף המבוקש אינו קיים.",
+    "backHome": "חזרה לדף הבית"
+  }
+}

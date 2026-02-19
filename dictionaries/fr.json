@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "Compteur de mots et de caractères",
+    "description": "Outil gratuit en ligne pour compter les mots, les caractères et analyser les textes."
+  },
+  "common": {
+    "appName": "WordCountr",
+    "language": "Langue",
+    "toggleTheme": "Changer le thème",
+    "backToHome": "Retour à l'accueil"
+  },
+  "counter": {
+    "placeholder": "Commencez à taper ou collez votre texte ici...",
+    "words": "Mots",
+    "characters": "Caractères",
+    "charactersNoSpaces": "Caractères (sans espaces)",
+    "sentences": "Phrases",
+    "paragraphs": "Paragraphes",
+    "readingTime": "Temps de lecture"
+  },
+  "nav": {
+    "home": "Accueil",
+    "legal": "Mentions légales",
+    "privacy": "Confidentialité"
+  },
+  "footer": {
+    "legal": "Mentions légales",
+    "privacy": "Politique de confidentialité",
+    "allRightsReserved": "Tous droits réservés"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "description": "La page demandée n'existe pas.",
+    "backHome": "Retour à l'accueil"
+  }
+}
