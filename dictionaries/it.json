@@ -16,7 +16,10 @@
     "charactersNoSpaces": "Caratteri (senza spazi)",
     "sentences": "Frasi",
     "paragraphs": "Paragrafi",
-    "readingTime": "Tempo di lettura"
+    "readingTime": "Tempo di lettura",
+    "selection": "Selezione",
+    "line": "Riga",
+    "column": "Col"
   },
   "nav": {
     "home": "Home",

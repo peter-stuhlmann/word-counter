@@ -16,7 +16,10 @@
     "charactersNoSpaces": "الأحرف (بدون مسافات)",
     "sentences": "الجمل",
     "paragraphs": "الفقرات",
-    "readingTime": "وقت القراءة"
+    "readingTime": "وقت القراءة",
+    "selection": "التحديد",
+    "line": "سطر",
+    "column": "عمود"
   },
   "nav": {
     "home": "الرئيسية",

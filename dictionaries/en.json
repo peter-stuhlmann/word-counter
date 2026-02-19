@@ -16,7 +16,10 @@
     "charactersNoSpaces": "Characters (no spaces)",
     "sentences": "Sentences",
     "paragraphs": "Paragraphs",
-    "readingTime": "Reading time"
+    "readingTime": "Reading time",
+    "selection": "Selection",
+    "line": "Line",
+    "column": "Col"
   },
   "nav": {
     "home": "Home",

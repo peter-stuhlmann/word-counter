@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation';
+import { cookies } from 'next/headers';
 import { Geist, Geist_Mono } from 'next/font/google';
 import { Noto_Sans_Arabic, Noto_Sans_Hebrew, Noto_Sans_SC } from 'next/font/google';
 import { locales, isRtl } from '@/lib/i18n/config';
@@ -60,8 +61,20 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
   const typedLocale = locale as Locale;
   const dir = isRtl(typedLocale) ? 'rtl' : 'ltr';
 
+  const cookieStore = await cookies();
+  const themeCookie = cookieStore.get('theme')?.value;
+  const isDark = themeCookie === 'dark';
+
+  // Fallback for first visit (no cookie): respect prefers-color-scheme
+  const prefersScript = !themeCookie
+    ? `(function(){try{if(window.matchMedia('(prefers-color-scheme:dark)').matches)document.documentElement.classList.add('dark')}catch(e){}})()`
+    : undefined;
+
   return (
-    <html lang={typedLocale} dir={dir}>
+    <html lang={typedLocale} dir={dir} className={isDark ? 'dark' : ''} suppressHydrationWarning>
+      <head>
+        {prefersScript && <script dangerouslySetInnerHTML={{ __html: prefersScript }} />}
+      </head>
       <body className={getFontClasses(typedLocale)}>
         {children}
       </body>

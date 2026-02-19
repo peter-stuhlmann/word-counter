@@ -16,7 +16,10 @@
     "charactersNoSpaces": "תווים (ללא רווחים)",
     "sentences": "משפטים",
     "paragraphs": "פסקאות",
-    "readingTime": "זמן קריאה"
+    "readingTime": "זמן קריאה",
+    "selection": "בחירה",
+    "line": "שורה",
+    "column": "עמודה"
   },
   "nav": {
     "home": "דף הבית",

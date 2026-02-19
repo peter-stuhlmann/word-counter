@@ -16,7 +16,10 @@
     "charactersNoSpaces": "字符数（不含空格）",
     "sentences": "句子",
     "paragraphs": "段落",
-    "readingTime": "阅读时间"
+    "readingTime": "阅读时间",
+    "selection": "选中文本",
+    "line": "行",
+    "column": "列"
   },
   "nav": {
     "home": "首页",

@@ -16,7 +16,10 @@
     "charactersNoSpaces": "Символы (без пробелов)",
     "sentences": "Предложения",
     "paragraphs": "Абзацы",
-    "readingTime": "Время чтения"
+    "readingTime": "Время чтения",
+    "selection": "Выделение",
+    "line": "Строка",
+    "column": "Столбец"
   },
   "nav": {
     "home": "Главная",

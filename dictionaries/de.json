@@ -16,7 +16,10 @@
     "charactersNoSpaces": "Zeichen (ohne Leerzeichen)",
     "sentences": "Sätze",
     "paragraphs": "Absätze",
-    "readingTime": "Lesezeit"
+    "readingTime": "Lesezeit",
+    "selection": "Auswahl",
+    "line": "Zeile",
+    "column": "Spalte"
   },
   "nav": {
     "home": "Startseite",
